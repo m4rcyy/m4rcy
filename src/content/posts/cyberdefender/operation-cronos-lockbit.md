@@ -6,7 +6,7 @@ image: ../../../assets/images/header1.jpg
 tags: [Blue Team]
 tactic: Impact
 tools: Google Search, Threat Intelligence Reports, OSINT
-category: Threat Intel
+category: CyberDefender
 draft: false
 ---
 
